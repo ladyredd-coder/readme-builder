@@ -1,10 +1,10 @@
 $ErrorActionPreference = 'Stop'
-$testDir = 'C:\Users\JalisaFranklin\AppData\Local\Temp\readme-builder-test'
+$testDir = $PSScriptRoot
 $imgDir  = Join-Path $testDir 'img'
 New-Item -ItemType Directory -Force -Path $imgDir | Out-Null
 Set-Content -LiteralPath (Join-Path $imgDir 'screenshot.png') -Value 'fixture' -Encoding UTF8
 
-$checker = 'C:\Users\JalisaFranklin\.claude\skills\readme-builder\scripts\check-readme.ps1'
+$checker = Join-Path (Split-Path $PSScriptRoot -Parent) 'scripts\check-readme.ps1'
 
 Write-Host '=== GOOD README (expect PASS) ==='
 & $checker -Path (Join-Path $testDir 'README.md')
