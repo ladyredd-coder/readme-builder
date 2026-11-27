@@ -17,6 +17,8 @@ Actively developed. The shelf list works; filtering is on the roadmap.
 
 ## Setup
 
+Install dependencies and start the local server.
+
 ### Install
 
 ```bash
@@ -52,3 +54,4 @@ repo/
 
 - [Setup](#setup)
 - [Features](#features)
+
